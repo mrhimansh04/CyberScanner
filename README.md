@@ -20,8 +20,6 @@ It allows users to scan IP addresses and custom port ranges directly from the te
 
 ## 📂 Project Structure
 
-
-
 ---
 
 # 💻 Installation Guide
@@ -32,11 +30,11 @@ It allows users to scan IP addresses and custom port ranges directly from the te
 |------------|-----------|
 | Make sure Python is installed | Make sure Python3 is installed |
 | Check version: <br> `python --version` | Check version: <br> `python3 --version` |
-| Run tool: <br> `python scanner.py` | Run tool: <br> `python3 scanner.py` |
+| Run tool: <br> `python cyberscanner.py` | Run tool: <br> `python3 cyberscanner.py` |
 
 ---
 
-## 📦 Install as CLI Tool (Using setup.py)
+## 📦 Install as CLI Tool (Optional)
 
 | 🪟 Windows | 🐧 Linux |
 |------------|-----------|
