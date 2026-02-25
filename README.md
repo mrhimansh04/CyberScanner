@@ -1,28 +1,59 @@
-# CyberScanner
 # 🛡️ CyberScanner
 
 CyberScanner is a lightweight, interactive network reconnaissance tool built in Python.  
-It performs multi-threaded TCP port scanning with a clean command-line interface inspired by Nmap.
+It allows users to scan IP addresses and port ranges directly from the terminal.
 
-> ⚠️ For educational and authorized security testing purposes only.
+> ⚠️ This tool is for educational and authorized testing purposes only.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- Interactive console mode
-- Multi-threaded TCP port scanning
+- Interactive CLI interface
 - Custom port range scanning
-- Cross-platform (Windows & Linux)
-- Installable via pip
-- Clean Nmap-style output
+- Works on Windows & Linux
+- Lightweight (no external dependencies)
+- Clean terminal logo appearance
+- Beginner-friendly project structure
 
 ---
 
-## 📦 Installation
+## 📂 Project Structure
 
-### 🔹 Clone the Repository
 
-```bash
-git clone https://github.com/yourusername/CyberScanner.git
-cd CyberScanner
+---
+
+# 💻 Installation Guide
+
+## 🖥️ Run Without Installing (Direct Run)
+
+| 🪟 Windows | 🐧 Linux |
+|------------|-----------|
+| Make sure Python is installed | Make sure Python3 is installed |
+| Check version: <br> `python --version` | Check version: <br> `python3 --version` |
+| Run tool: <br> `python scanner.py` | Run tool: <br> `python3 scanner.py` |
+
+---
+
+## 📦 Install as CLI Tool (Using setup.py)
+
+| 🪟 Windows | 🐧 Linux |
+|------------|-----------|
+| Install package: <br> `pip install .` | Install package: <br> `pip3 install .` |
+| Run from anywhere: <br> `cyberscanner` | Run from anywhere: <br> `cyberscanner` |
+
+---
+
+## ⚙️ If "python not recognized" Error Appears
+
+| 🪟 Windows Fix | 🐧 Linux Fix |
+|----------------|--------------|
+| Reinstall Python from official website | Install Python3: <br> `sudo apt install python3` |
+| During installation check **Add Python to PATH** | Install pip: <br> `sudo apt install python3-pip` |
+| Restart CMD after installation | Verify pip: <br> `pip3 --version` |
+
+---
+
+# 🚀 Usage
+
+Start the tool:
