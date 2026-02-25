@@ -1,9 +1,9 @@
 # 🛡️ CyberScanner
 
 CyberScanner is a lightweight, interactive network reconnaissance tool built in Python.  
-It allows users to scan IP addresses and port ranges directly from the terminal.
+It allows users to scan IP addresses and custom port ranges directly from the terminal.
 
-> ⚠️ This tool is for educational and authorized testing purposes only.
+> ⚠️ This tool is strictly for educational and authorized security testing purposes only.
 
 ---
 
@@ -12,13 +12,14 @@ It allows users to scan IP addresses and port ranges directly from the terminal.
 - Interactive CLI interface
 - Custom port range scanning
 - Works on Windows & Linux
-- Lightweight (no external dependencies)
-- Clean terminal logo appearance
+- No external dependencies
+- Clean startup logo interface
 - Beginner-friendly project structure
 
 ---
 
 ## 📂 Project Structure
+
 
 
 ---
